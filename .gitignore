@@ -1,0 +1,10 @@
+# Ignore these specific files
+X_sequences.npy
+Y_sequences.npy
+enhanced_hybrid_modelVer3.pth
+lightgbm_model.pkl
+xgboost_model.pkl
+m (1).csv
+scaler_X.pkl
+scaler_Y.pkl
+
